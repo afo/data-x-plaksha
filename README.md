@@ -4,7 +4,6 @@
 
 #### Teaching team:
 - Instructor: Alexander Fred-Ojala
-- TA: Joseph Thomas Thachil
 
 *This is the official Github repository for the Data-X class at UC Plaksha*
 
@@ -51,7 +50,6 @@ git pull
 ## 📧 Contact
 
 - **Alexander Fred-Ojala:** afo @ berkeley edu ([LinkedIn](https://www.linkedin.com/in/alexanderfo/))
-- **Joseph Thomas Thachil**: joseph.thachil @ plaksha.edu.in
 
 
 ## 📁 About the Course
